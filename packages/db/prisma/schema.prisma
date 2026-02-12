@@ -1,0 +1,11 @@
+// Prisma schema for KodNestCareers database (scaffold only).
+// Define models and relations here later.
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+generator client {
+  provider = "prisma-client-js"
+}

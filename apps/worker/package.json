@@ -1,0 +1,11 @@
+{
+  "name": "@kodnestcareers/worker",
+  "version": "0.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "echo \"Implement worker dev script later\"",
+    "build": "echo \"Implement worker build script later\"",
+    "start": "echo \"Implement worker start script later\"",
+    "test": "echo \"Implement worker tests later\""
+  }
+}

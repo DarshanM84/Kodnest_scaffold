@@ -1,0 +1,11 @@
+{
+  "name": "@kodnestcareers/db",
+  "version": "0.0.0",
+  "private": true,
+  "scripts": {
+    "generate": "echo \"Add Prisma client generation command later\"",
+    "migrate": "echo \"Add database migration command later\"",
+    "lint": "echo \"Implement db lint script later\"",
+    "test": "echo \"Implement db tests later\""
+  }
+}

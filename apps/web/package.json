@@ -1,0 +1,12 @@
+{
+  "name": "@kodnestcareers/web",
+  "version": "0.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "echo \"Implement web dev script later\"",
+    "build": "echo \"Implement web build script later\"",
+    "start": "echo \"Implement web start script later\"",
+    "lint": "echo \"Implement web lint script later\"",
+    "test": "echo \"Implement web tests later\""
+  }
+}

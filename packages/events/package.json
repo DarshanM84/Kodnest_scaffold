@@ -1,0 +1,10 @@
+{
+  "name": "@kodnestcareers/events",
+  "version": "0.0.0",
+  "private": true,
+  "scripts": {
+    "build": "echo \"Implement events build script later\"",
+    "lint": "echo \"Implement events lint script later\"",
+    "test": "echo \"Implement events tests later\""
+  }
+}

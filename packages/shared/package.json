@@ -1,0 +1,10 @@
+{
+  "name": "@kodnestcareers/shared",
+  "version": "0.0.0",
+  "private": true,
+  "scripts": {
+    "build": "echo \"Implement shared build script later\"",
+    "lint": "echo \"Implement shared lint script later\"",
+    "test": "echo \"Implement shared tests later\""
+  }
+}

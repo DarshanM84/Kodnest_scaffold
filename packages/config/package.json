@@ -1,0 +1,10 @@
+{
+  "name": "@kodnestcareers/config",
+  "version": "0.0.0",
+  "private": true,
+  "scripts": {
+    "build": "echo \"Implement config build script later\"",
+    "lint": "echo \"Implement config lint script later\"",
+    "test": "echo \"Implement config tests later\""
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "name": "@kodnestcareers/ai-gateway",
+  "version": "0.0.0",
+  "private": true,
+  "scripts": {
+    "build": "echo \"Implement ai-gateway build script later\"",
+    "lint": "echo \"Implement ai-gateway lint script later\"",
+    "test": "echo \"Implement ai-gateway tests later\""
+  }
+}

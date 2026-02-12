@@ -1,0 +1,39 @@
+# Node / pnpm
+node_modules
+pnpm-lock.yaml
+.pnp.*
+
+# Build artifacts
+dist
+build
+.turbo
+.next
+coverage
+
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Environment
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Editor / OS
+.DS_Store
+Thumbs.db
+.idea
+.vscode
+
+# Local data
+output
+tmp
+
+# Docker
+docker-data
